@@ -10,3 +10,6 @@ elif grade == 90:
     print("You got an A!")
 else:
     print("You failed.")
+
+
+print("Your grade is:", grade)
