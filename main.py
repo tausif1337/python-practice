@@ -13,3 +13,5 @@ else:
 
 
 print("Your grade is:", grade)
+
+print("Your grade is:", grade)
